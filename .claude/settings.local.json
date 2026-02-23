@@ -1,0 +1,24 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(docker-compose up:*)",
+      "Bash(python -m pytest:*)",
+      "Bash(python3:*)",
+      "Bash(pip3 install:*)",
+      "Bash(source:*)",
+      "Bash(pip install:*)",
+      "Bash(/home/claude-auto/.local/bin/pytest tests/ -v)",
+      "Bash(docker compose up:*)",
+      "Bash(apt-get update:*)",
+      "Bash(apt-get install:*)",
+      "Bash(/home/claude-auto/.local/bin/pytest tests/test_ribosome.py tests/test_chaperone.py -v)",
+      "Bash(/home/claude-auto/.local/bin/pytest tests/test_ribosome.py::TestRibosome::test_generate_with_llm -v)",
+      "Bash(/home/claude-auto/.local/bin/pytest tests/ -v --ignore=tests/test_morphogen_pool.py --ignore=tests/test_notch_lock.py)",
+      "Bash(/home/claude-auto/.local/bin/pytest tests/ --ignore=tests/test_morphogen_pool.py --ignore=tests/test_notch_lock.py -q)",
+      "Bash(git -C /workspace/life status)",
+      "Bash(git init:*)",
+      "Bash(git add:*)",
+      "Bash(git rm:*)"
+    ]
+  }
+}
